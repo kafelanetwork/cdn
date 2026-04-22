@@ -1,0 +1,1895 @@
+{
+    "total_books": 210,
+    "books": [
+        {
+            "name": "বিষয়ভিত্তিক আয়াত ও হাদিস সংকলন",
+            "writer": "আইসিএস পাবলিকেশন",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/kh8UeprFeUaLlW1LQ7nb685yRWOEV7jkOttcoyj6.jpeg",
+            "url": "https://shibircloud.com/pdf/ayat_hadith_songkolon_v2.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "পবিত্র কোরআনের মু’জিজা",
+            "writer": "মাওলানা দেলাওয়ার হোসাইন সাঈদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/pobitro_quraner_mujija.jpg",
+            "url": "http://shibircloud.com/pdf/pobitro_quraner_mujija.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "ইলমুত তাফসির, ইলমুল হাদিস, ইলমুল ফিকাহ",
+            "writer": "বাংলাদেশ ইসলামিক সেন্টার",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/ilmut_tafsir_ilmul_hadis_ilmul_fikah.jpg",
+            "url": "http://shibircloud.com/pdf/ilmut_tafsir_ilmul_hadis_ilmul_fikah.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "আল-কুরআনে বিজ্ঞান",
+            "writer": "ইসলামিক এডুকেশন সোসাইটি",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/al_qurane_biggan.jpg",
+            "url": "http://shibircloud.com/pdf/al_qurane_biggan.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফহীমুল কুরআন – সারসংক্ষেপ (আমপারার তাফসীর)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/9e2BRj2TBRHBIUk7ogMzqAuqw7Mhk7CZq7ivxgX5.jpeg",
+            "url": "http://shibircloud.com/pdf/tafheemul_quran_ampara.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সঞ্চয়নঃ বিষয় ভিত্তিক কুরআন ও হাদীস",
+            "writer": "আইসিএস পাবলিকেশন",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/52_Slide1.jpg",
+            "url": "http://shibircloud.com/pdf/shoncoyon.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীরে ওসমানী ( ১ম খন্ড )",
+            "writer": "শায়খুল ইসলাম হযরত মাওলানা শাববীর আহমদ ওসমানী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/c1-Copy.jpg",
+            "url": "http://shibircloud.com/pdf/tafsir_e_usmani_01.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীরে ওসমানী ( ২য় খন্ড )",
+            "writer": "শায়খুল ইসলাম হযরত মাওলানা শাববীর আহমদ ওসমানী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/c1-Copy.jpg",
+            "url": "http://shibircloud.com/pdf/tafsir_e_usmani_02.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীরে ওসমানী ( ৭ম খন্ড )",
+            "writer": "শায়খুল ইসলাম হযরত মাওলানা শাববীর আহমদ ওসমানী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/c1-Copy.jpg",
+            "url": "http://shibircloud.com/pdf/tafsir_e_usmani_07.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "উলুমুল-কুরআন",
+            "writer": "Ahmed Vondenffer",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/5016985.jpg",
+            "url": "http://shibircloud.com/pdf/ulum_al_quran.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "The Message of Al-Quran",
+            "writer": "Allama Mohammad Asad",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/QuranFullByMohdAsad-1.jpg",
+            "url": "http://shibircloud.com/pdf/the_message_of_al_quran.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "The glorious Quran",
+            "writer": "Allama Yousuf Ali",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/thqyarz.jpg",
+            "url": "http://shibircloud.com/pdf/the_glorious_quran.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "কোরআন গবেষণার মূলনীতি",
+            "writer": "মাওলানা আমীন আহসান ইসলাহী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Slide151.jpg",
+            "url": "http://shibircloud.com/pdf/quran_gobeshonar_mulniti.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "কুরআনের মহত্ব ও মর্যাদা",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Slide139.jpg",
+            "url": "http://shibircloud.com/pdf/quraner_mohotto_o_morjada.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফহীমুল কুরআন – ২০শ খন্ড – বিষয় নির্দেশিকা",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Slide118.jpg",
+            "url": "http://shibircloud.com/pdf/tafheemul_quraner_bishoy_nirdeshika_20.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "আল-কুরআনের শৈল্পিক সৌন্দর্য",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Slide1.jpg",
+            "url": "http://shibircloud.com/pdf/al_quraner_shoilpik_soundorjo.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তফসীরে মা’আরেফুল কোরআন (১ম খন্ড)",
+            "writer": "মুফতি মুহাম্মদ শফী রহ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/c1-Copy.jpg",
+            "url": "http://shibircloud.com/pdf/maariful_quran_01.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তফসীরে মা’আরেফুল কোরআন ( ২য় খন্ড )",
+            "writer": "মুফতি মুহাম্মদ শফী রহ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/c1-Copy.jpg",
+            "url": "http://shibircloud.com/pdf/maariful_quran_02.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তফসীরে মা’আরেফুল কোরআন (০৩ )",
+            "writer": "মুফতি মুহাম্মদ শফী রহ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/c1-Copy.jpg",
+            "url": "http://shibircloud.com/pdf/maariful_quran_03.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তফসীরে মা’আরেফুল কোরআন (৪র্থ খন্ড )",
+            "writer": "মুফতি মুহাম্মদ শফী রহ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/c1-Copy.jpg",
+            "url": "http://shibircloud.com/pdf/maariful_quran_04.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তফসীরে মা’আরেফুল কোরআন ( ৫ম খন্ড )",
+            "writer": "মুফতি মুহাম্মদ শফী রহ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/c1-Copy.jpg",
+            "url": "http://shibircloud.com/pdf/maariful_quran_05.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তফসীরে মা’আরেফুল কোরআন ( ৬ষ্ঠ খন্ড )",
+            "writer": "মুফতি মুহাম্মদ শফী রহ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/c1-Copy.jpg",
+            "url": "http://shibircloud.com/pdf/maariful_quran_06.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তফসীরে মা’আরেফুল কোরআন ( ৭ম খন্ড )",
+            "writer": "মুফতি মুহাম্মদ শফী রহ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/c1-Copy.jpg",
+            "url": "http://shibircloud.com/pdf/maariful_quran_07.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তফসীরে মা’আরেফুল কোরআন ( ৮ম খন্ড )",
+            "writer": "মুফতি মুহাম্মদ শফী রহ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/c1-Copy.jpg",
+            "url": "http://shibircloud.com/pdf/maariful_quran_08.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সহজ বাংলায় আল কুরআনের অনুবাদ ( ১ম খন্ড )",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/main.jpg",
+            "url": "http://shibircloud.com/pdf/sohoj_banglay_al_quraner_onubad_01.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সহজ বাংলায় আল কুরআনের অনুবাদ ( ২য় খন্ড )",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/main.jpg",
+            "url": "http://shibircloud.com/pdf/sohoj_banglay_al_quraner_onubad_02.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সহজ বাংলায় আল কুরআনের অনুবাদ ( ৩য় খন্ড )",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/main.jpg",
+            "url": "http://shibircloud.com/pdf/sohoj_banglay_al_quraner_onubad_03.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "কোরাণের গল্প",
+            "writer": "বন্দে আলী মিয়া",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Slide1-24.jpg",
+            "url": "http://shibircloud.com/pdf/quraner_golpo.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "কুরআন পড়ো জীবন গড়ো",
+            "writer": "আবদুস শহীদ নাসিম",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Slide1-23.jpg",
+            "url": "http://shibircloud.com/pdf/quran_poro_jibon_goro.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "কুরআন অধ্যয়ন সহায়িকা",
+            "writer": "খুর্‌রম জাহ্ মুরাদ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Picture4.png",
+            "url": "https://shibircloud.com/pdf/quran_oddhoyon_sohayika_v2.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "কুরআনের অভিধান",
+            "writer": "হাফেজ মুনির উদ্দীন",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Picture3.png",
+            "url": "https://shibircloud.com/pdf/quraner_ovidhan_v2.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "কুরআনের মর্মকথা",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Picture2.png",
+            "url": "https://shibircloud.com/pdf/quraner_mormokotha_v2.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "কুরআন ব্যাখ্যার মূলনীতি",
+            "writer": "শাহ ওয়ালিউল্লাহ দেহলভী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/80_Picture1.png",
+            "url": "https://shibircloud.com/pdf/quran_bekkhar_mulniti_v2.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তা’লীমুল কুরআন",
+            "writer": "মাওলানা এ.কে.এম শাহজাহান",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/81_Picture4.png",
+            "url": "https://shibircloud.com/pdf/talimul_quran_v2.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাজবীদ শিক্ষা",
+            "writer": "মুহাম্মদ সফিকুল্লাহ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/fLW0XqRlSNOuEJ4Ow0xDA7HYJWrBEc2PyUVheop7.png",
+            "url": "https://shibircloud.com/pdf/tajbid_shikkha_v2.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সম্পুর্ণ তাফহীম একটি পিডিএফ ফাইলে ডাউনলোড",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/ssErtdD9w7H26XYHY6JBs2JP7GGPEH7ODh4pOz8V.jpeg",
+            "url": "http://shibircloud.com/pdf/tafheemul_quran.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফহীম ওয়েবসাইট",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/LMct0NLnqEqPviyb9UXHqmeGIxSGPilhBxvkaLzj.jpeg",
+            "url": "https://www.banglatafheem.com/",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "কোরআন শরীফ – সহজ সরল বাংলা অনুবাদ",
+            "writer": "হাফেজ মুনির উদ্দীন",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/q-1.jpg",
+            "url": "http://shibircloud.com/pdf/quran_sharif_sohoj_shorol_bangla_onubad.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "মহাগ্রন্থ আল – কোরআন কি ও কেন",
+            "writer": "আবুল কালাম মুহাম্মাদ ইউসুফ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/mohagrontho.png",
+            "url": "https://shibircloud.com/pdf/mohagrontho_al_quran_ki_o_keno_v2.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "শব্দার্থে আল কুরআনুল মজীদ ( ১ম খন্ড )",
+            "writer": "মতিউর রহমান খান",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/shobdarthe.jpg",
+            "url": "http://shibircloud.com/pdf/shobdarthe_al_quranul_majid_01.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "শব্দার্থে আল কুরআনুল মজীদ ( ২য় খন্ড )",
+            "writer": "মতিউর রহমান খান",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/shobdarthe.jpg",
+            "url": "http://shibircloud.com/pdf/shobdarthe_al_quranul_majid_02.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "শব্দার্থে আল কুরআনুল মজীদ ( ৩য় খন্ড )",
+            "writer": "মতিউর রহমান খান",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/shobdarthe.jpg",
+            "url": "http://shibircloud.com/pdf/shobdarthe_al_quranul_majid_03.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "শব্দার্থে আল কুরআনুল মজীদ ( ৪র্থ খন্ড )",
+            "writer": "মতিউর রহমান খান",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/shobdarthe.jpg",
+            "url": "http://shibircloud.com/pdf/shobdarthe_al_quranul_majid_04.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "শব্দার্থে আল কুরআনুল মজীদ ( ৫ম খন্ড )",
+            "writer": "মতিউর রহমান খান",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/shobdarthe.jpg",
+            "url": "http://shibircloud.com/pdf/shobdarthe_al_quranul_majid_05.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "শব্দার্থে আল কুরআনুল মজীদ ( ৬ষ্ঠ খন্ড )",
+            "writer": "মতিউর রহমান খান",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/shobdarthe.jpg",
+            "url": "http://shibircloud.com/pdf/shobdarthe_al_quranul_majid_06.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "শব্দার্থে আল কুরআনুল মজীদ ( ৭ম খন্ড )",
+            "writer": "মতিউর রহমান খান",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/shobdarthe.jpg",
+            "url": "http://shibircloud.com/pdf/shobdarthe_al_quranul_majid_07.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "শব্দার্থে আল কুরআনুল মজীদ ( ৮ম খন্ড )",
+            "writer": "মতিউর রহমান খান",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/shobdarthe.jpg",
+            "url": "http://shibircloud.com/pdf/shobdarthe_al_quranul_majid_08.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "শব্দার্থে আল কুরআনুল মজীদ ( ৯ম খন্ড )",
+            "writer": "মতিউর রহমান খান",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/shobdarthe.jpg",
+            "url": "http://shibircloud.com/pdf/shobdarthe_al_quranul_majid_09.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "শব্দার্থে আল কুরআনুল মজীদ ( ১০ম খন্ড )",
+            "writer": "মতিউর রহমান খান",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/shobdarthe.jpg",
+            "url": "http://shibircloud.com/pdf/shobdarthe_al_quranul_majid_10.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 01 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_01.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 02 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_02.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 03 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_03.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 04 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_04.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 05 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_05.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 06 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_06.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 07 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_07.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 08 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_08.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 09 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_09.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 10 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_10.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 11 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_11.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 12 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_12.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 13 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_13.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 14 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_14.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 15 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_15.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 16 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_16.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 17 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_17.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 18 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_18.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 19 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_19.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 20 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_20.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন (Part – 21 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_21.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ফী যিলালিল কোরআন ( Part – 22 )",
+            "writer": "সাইয়েদ কুতুব",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jilalil.png",
+            "url": "http://shibircloud.com/pdf/fi_zilalil_quran_22.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ইবনে কাসীর ( Part – 01, 02, 03 )",
+            "writer": "হাফেজ ইমাদুদ্দিন ইবনু কাসীর (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/kasir1.png",
+            "url": "http://shibircloud.com/pdf/tafsir_ibn_kasir_01_02_03.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ইবনে কাসীর ( Part – 04, 05, 06, 07 )",
+            "writer": "হাফেজ ইমাদুদ্দিন ইবনু কাসীর (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/kasir1.png",
+            "url": "http://shibircloud.com/pdf/tafsir_ibn_kasir_04_05_06_07.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ইবনে কাসীর ( Part – 08, 09, 10, 11 )",
+            "writer": "হাফেজ ইমাদুদ্দিন ইবনু কাসীর (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/kasir1.png",
+            "url": "http://shibircloud.com/pdf/tafsir_ibn_kasir_08_09_10_11.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ইবনে কাসীর ( Part – 12 )",
+            "writer": "হাফেজ ইমাদুদ্দিন ইবনু কাসীর (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/kasir1.png",
+            "url": "http://shibircloud.com/pdf/tafsir_ibn_kasir_12.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ইবনে কাসীর ( Part – 13 )",
+            "writer": "হাফেজ ইমাদুদ্দিন ইবনু কাসীর (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/kasir1.png",
+            "url": "http://shibircloud.com/pdf/tafsir_ibn_kasir_13.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ইবনে কাসীর ( Part – 14 )",
+            "writer": "হাফেজ ইমাদুদ্দিন ইবনু কাসীর (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/kasir1.png",
+            "url": "http://shibircloud.com/pdf/tafsir_ibn_kasir_14.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ইবনে কাসীর ( Part – 15 )",
+            "writer": "হাফেজ ইমাদুদ্দিন ইবনু কাসীর (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/kasir1.png",
+            "url": "http://shibircloud.com/pdf/tafsir_ibn_kasir_15.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ইবনে কাসীর ( Part – 16 )",
+            "writer": "হাফেজ ইমাদুদ্দিন ইবনু কাসীর (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/kasir1.png",
+            "url": "http://shibircloud.com/pdf/tafsir_ibn_kasir_16.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ইবনে কাসীর ( Part – 17 )",
+            "writer": "হাফেজ ইমাদুদ্দিন ইবনু কাসীর (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/kasir1.png",
+            "url": "http://shibircloud.com/pdf/tafsir_ibn_kasir_17.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফসীর ইবনে কাসীর ( Part – 18 )",
+            "writer": "হাফেজ ইমাদুদ্দিন ইবনু কাসীর (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/kasir1.png",
+            "url": "http://shibircloud.com/pdf/tafsir_ibn_kasir_18.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "তাফহীমুল কুরআনের ভূমিকা",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/tafhimul-quran.jpg",
+            "url": "https://shibircloud.com/pdf/tafhimul_quraner_vumika_v2.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "কুরআন বুঝা সহজ",
+            "writer": "অধ্যাপক গোলাম আযম",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/5Jy9vuMO2BZU3CmePlsKc4SgGTjl9fEYVw7w2XYC.png",
+            "url": "https://shibircloud.com/pdf/quran_bujha_sohoj_v2.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "৩০তম পারা- ১৯তম খণ্ড (তাফহীমুল কুরআন)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/2UXU4mQHrWXlHiRxSykWDxGu89Ip8jyWHRpBZdc0.png",
+            "url": "https://www.icsbook.info/uploads/quran/school/30para19part.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "নামাজে বহুল পঠিত ১২টি সূরা : সূরা আল আসর থেকে সূরা আন নাস পর্যন্ত",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/JFHXxRhr63oMg1JJs6E4iZHX3zjUIz4Ap0njdqZR.png",
+            "url": "https://www.icsbook.info/uploads/quran/kormi/asor_theke_nas.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল বাকারা : ১ম ও ২য় রুকু",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/uQffB8O50bEJCndWOVptRsboULHhQo7N4Qjdnhdf.png",
+            "url": "https://www.icsbook.info/uploads/quran/kormi/bakara_1st_ruku.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল জিলজাল",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/HuDImVatnHTP5HomSOp1Xsb88FgJsSyaG20nwqYw.png",
+            "url": "https://www.icsbook.info/uploads/quran/kormi/jiljal.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আস্ সফ",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/3Y0Z6IsiCfVuCgeUizOQHmFcM3ZmiNktMHgIFg42.png",
+            "url": "https://www.icsbook.info/uploads/quran/kormi/sura_sof.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আত তাওবা",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/BteW7jApqUiHpvUUuyrW7Rsx65pIaH19TQc2saz3.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%A4%20%E0%A6%A4%E0%A6%BE%E0%A6%93%E0%A6%AC%E0%A6%BE.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আন নূর  (২৭-৩০)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/QlULbIhluFKfRgcHcd5hLdAaKkxLKQfgxdYCKqnp.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%A8%20%E0%A6%A8%E0%A7%82%E0%A6%B0%20%20(%E0%A7%A8%E0%A7%AD-%E0%A7%A9%E0%A7%A6).pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল আনকাবুত  (১ম রুকু)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/pzODW057qwQTi7bXvtSLuVr2fBIAJzHvwOb8jcUS.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%86%E0%A6%A8%E0%A6%95%E0%A6%BE%E0%A6%AC%E0%A7%81%E0%A6%A4%20%20(%E0%A7%A7%E0%A6%AE%20%E0%A6%B0%E0%A7%81%E0%A6%95%E0%A7%81).pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল আলাক",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/zZQC64v3YcQE1oLpdvtfQLgXymuJkM91bpSpM7CW.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%95.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল আসর",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/OMpCsE4SH4NvS8BWG8oNJ7xqzIErIusnKPTCEVNZ.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%86%E0%A6%B8%E0%A6%B0.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল ইনফিতার",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/EcSAUOozk5kppjNAf3LQ3D9mQJ4z0ApAsX8lLmvs.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%87%E0%A6%A8%E0%A6%AB%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%B0.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল ওয়াকিয়া",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/lG93tnEgQTZaK4UL8YjdjUBr5ryMsPInb4PQPs85.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল গাশিয়া",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/WOWQx5gT3URxGb46h9Ii0FGLi1iGcI8HDwdWcmcV.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%97%E0%A6%BE%E0%A6%B6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল ফুরকান (শেষ রুকু)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/vBNXz3FXPcXl4duIZkjuUvBsBMnJsa8S37RIYOqp.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%AB%E0%A7%81%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%A8%20(%E0%A6%B6%E0%A7%87%E0%A6%B7%20%E0%A6%B0%E0%A7%81%E0%A6%95%E0%A7%81).pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল বাকারা (১৫২-১৫৭)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/ZkW5xFwh8d1MfheGCGd5sh4xdGFTshz56eluidR9.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE%20(%E0%A7%A7%E0%A7%AB%E0%A7%A8-%E0%A7%A7%E0%A7%AB%E0%A7%AD).pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল বুরুজ",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/O3LYYbxkg7eH0LyYbumbh1lxPYscQvwTLjYvTtHU.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%AC%E0%A7%81%E0%A6%B0%E0%A7%81%E0%A6%9C.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল মুজ্জাম্মিল",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/2TtV9CuBmvzRGlEc1LoYgz8XCo20rvcm4gUJLqnN.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%AE%E0%A7%81%E0%A6%9C%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%BF%E0%A6%B2.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল মুদ্দাসসির (আয়াত ১-৭)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/YIQTpIQ0NhOXNnjQjjchug2YTMovnTBQUtMoX2Rd.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A6%E0%A6%BE%E0%A6%B8%E0%A6%B8%E0%A6%BF%E0%A6%B0%20(%E0%A6%86%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A4%20%E0%A7%A7-%E0%A7%AD).pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল মুমিনুন (১ম রুকু)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/uu9XL22XrTiSA2qCTtQRX9jGs9pmsG4QhyCxskOI.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%AE%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A7%81%E0%A6%A8%20(%E0%A7%A7%E0%A6%AE%20%E0%A6%B0%E0%A7%81%E0%A6%95%E0%A7%81).pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল লাইল",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/52AzJIhbbSIB7VkDmpSayMADWXZa3zATjomWyFe5.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%B2.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল হাদিদ (শেষ রুকু)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/UXY0rXwKlMg87ZMgPjUlAKXxvMHd8wLEhOVW0PP2.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%B9%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%A6%20(%E0%A6%B6%E0%A7%87%E0%A6%B7%20%E0%A6%B0%E0%A7%81%E0%A6%95%E0%A7%81).pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল হুজুরাত (১ম রুকু)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/JvcY63pDnyBPuHEQlhvr76LA32LC2Sm4A71yjtCs.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%B9%E0%A7%81%E0%A6%9C%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%A4%20(%E0%A7%A7%E0%A6%AE%20%E0%A6%B0%E0%A7%81%E0%A6%95%E0%A7%81).pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল হুমাজাহ",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/FNHl3jITKwpcafSoMz0vXWGB7Gi8X68cMLAvvyjA.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%B9%E0%A7%81%E0%A6%AE%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B9.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আলে ইমরান  (১৩-২০ রুকু)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/pYAizybB9Q7EXCRyuyJquH4Qpy7qvQr9gNDW2LXC.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%E0%A7%87%20%E0%A6%87%E0%A6%AE%E0%A6%B0%E0%A6%BE%E0%A6%A8%20%20(%E0%A7%A7%E0%A7%A9-%E0%A7%A8%E0%A7%A6%20%E0%A6%B0%E0%A7%81%E0%A6%95%E0%A7%81).pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আস সফ",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/LUbrIjjuiM5msSbHf3EJ31ugkamCqWpVbqOKVi5y.png",
+            "url": "https://www.icsbook.info/uploads/quran/sathi/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B8%20%E0%A6%B8%E0%A6%AB.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আজ জুমার",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/zwGWsNPNgMqIkfWrzFFd4KiPdpamZiZ1GUc0EDBA.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%9C%20%E0%A6%9C%E0%A7%81%E0%A6%AE%E0%A6%BE%E0%A6%B0.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আন নিসা",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/vZpXHMzc0bM6SRJhi9bJu2WLaeMCvwwim9epvypg.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%A8%20%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%BE.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আন নূর",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/7CH4eSSTdSMPMvx7OudE7XWYHwERYwMkU0i3CFpc.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%A8%20%E0%A6%A8%E0%A7%82%E0%A6%B0.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আর রহমান",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/NtzBF2oaZA2geSPAkP7JvQpzUGCxK01LhTv63M7a.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B0%20%E0%A6%B0%E0%A6%B9%E0%A6%AE%E0%A6%BE%E0%A6%A8.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আর রুম  (১ম রুকু)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/BbbA3PS5o5A43GEU9WRHoFqyH8PmMeN8X0AvNelZ.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B0%20%E0%A6%B0%E0%A7%81%E0%A6%AE%20%20(%E0%A7%A7%E0%A6%AE%20%E0%A6%B0%E0%A7%81%E0%A6%95%E0%A7%81).pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল আনফাল",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/9vYmGQK4LxHGkn9PSBpvHilp6XHttGbfcCduOSG6.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%86%E0%A6%A8%E0%A6%AB%E0%A6%BE%E0%A6%B2.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল আম্বিয়া",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/yNWLVu0IdzNwrjpYxvZyZDZUmWjNWDfz9capavsP.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%86%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল আরাফ  (১ম-৪র্থ রুকু)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/9lwZCG5gswWnkdJX5nB85Bdr8PvHFEGKu0KpWrgL.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%86%E0%A6%B0%E0%A6%BE%E0%A6%AB%20%20(%E0%A7%A7%E0%A6%AE-%E0%A7%AA%E0%A6%B0%E0%A7%8D%E0%A6%A5%20%E0%A6%B0%E0%A7%81%E0%A6%95%E0%A7%81).pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল ফাতাহ",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/l0bxFKyQJhK2ZVS8DFLzaPFNGUSHHyNoBd7CDk6x.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%AB%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B9.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল ফুরকান",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/nyUWCkKPaZoHKEz3FW3WkXoY9HIfpAghNjlV23ol.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%AB%E0%A7%81%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%A8.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল বাকারা",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/lwBK0kvC9LXSETHaQ9RbRC4KPCvlQAgxPmh4sE1o.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল মুনাফিকুন",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/1Z2mHty2uyXznHOYuewlRv4M3vEm8TrQaSk1VCYb.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%AE%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AB%E0%A6%BF%E0%A6%95%E0%A7%81%E0%A6%A8.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল হজ  (শেষ রুকু)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/qzgIzTgoFstbxSbemuw0FG0Ooja6uX8n5TJjAaA7.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%B9%E0%A6%9C%20%20(%E0%A6%B6%E0%A7%87%E0%A6%B7%20%E0%A6%B0%E0%A7%81%E0%A6%95%E0%A7%81).pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল হাদিদ",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/eyN5zDDy1tMaTsb3dH6zsQy5f0DdaXyDnXkXS50y.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%B9%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%A6.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল হাশর  (শেষ রুকু)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/H88YszEHb9hHQlVCR6cg2RZnA1NXSZ6Neye4VisH.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%B9%E0%A6%BE%E0%A6%B6%E0%A6%B0%20%20(%E0%A6%B6%E0%A7%87%E0%A6%B7%20%E0%A6%B0%E0%A7%81%E0%A6%95%E0%A7%81).pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আল হুজুরাত",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/3akSiyMl9I8zAU6cPwtrxp6DvFHG5nFDRS5nLhXe.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%20%E0%A6%B9%E0%A7%81%E0%A6%9C%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%A4.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা আলে ইমরান",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/XYCNcXPxZ4F44HazsXE1PCYnAW2piIEtPiJlUIVz.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%E0%A7%87%20%E0%A6%87%E0%A6%AE%E0%A6%B0%E0%A6%BE%E0%A6%A8.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা ইউসুফ",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/PDp5tk9H2WZhdeAiQsLZsJ5CHxtjOndf6pDR2O8H.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%87%E0%A6%89%E0%A6%B8%E0%A7%81%E0%A6%AB.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা ইয়াসিন",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/pFkHuu8P4uPYwhZS6rTEpjoDfUqjCe78e6CGLSdo.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা নূহ (শেষ রুকু)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/zmS1SxESJ503F7qv7nafjCjzQYh0Hmnneyj6JSPU.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%A8%E0%A7%82%E0%A6%B9%20(%E0%A6%B6%E0%A7%87%E0%A6%B7%20%E0%A6%B0%E0%A7%81%E0%A6%95%E0%A7%81).pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা বনি ঈসরাইল (২য় রুকু)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/81WnJdTpKuju0JzxtrUn2XvirL7DYm7lonQ8lbtu.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%AC%E0%A6%A8%E0%A6%BF%20%E0%A6%88%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A6%87%E0%A6%B2%20(%E0%A7%A8%E0%A6%AF%E0%A6%BC%20%E0%A6%B0%E0%A7%81%E0%A6%95%E0%A7%81).pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা মুহাম্মদ",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/oj3cOJD7zunSwLb5AXpe6W0fZuKHv17yPJv0d5uv.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%AE%E0%A7%81%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সূরা লুকমান  (২য় রুকু)",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/K1xK53brQBHw4O93eQ9zxH7sVhlleNdO0IP73WvS.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%B2%E0%A7%81%E0%A6%95%E0%A6%AE%E0%A6%BE%E0%A6%A8%20%20(%E0%A7%A8%E0%A6%AF%E0%A6%BC%20%E0%A6%B0%E0%A7%81%E0%A6%95%E0%A7%81).pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "৩০ তম পারা - ১৯ তম খণ্ড",
+            "writer": "সাইয়েদ আবুল আ’লা মওদূদী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/973t2CV7wDCob7Ay7qNp0OA0IbjvUB6X83lO9Zn1.png",
+            "url": "https://www.icsbook.info/uploads/quran/member/%E0%A7%A9%E0%A7%A6%20%E0%A6%A4%E0%A6%AE%20%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A6%BE%20-%20%E0%A7%A7%E0%A7%AF%20%E0%A6%A4%E0%A6%AE%20%E0%A6%96%E0%A6%A3%E0%A7%8D%E0%A6%A1.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "কুরাআনে আখেরাতের ছবি",
+            "writer": "এ বি এম খালেক মজুমদার",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/x6Lc9wAoVbe069LFFXfZejewwlPgwAWLVTdd8sax.png",
+            "url": "https://shibircloud.com/pdf/qurane_aka_akherater_chobi.pdf",
+            "category": "কোরআন",
+            "category_icon": "https://ref-icons.pages.dev/3.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "রাহে আমল – ১ম খণ্ড",
+            "writer": "আল্লামা জলীল আহসান নদভী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/OCpRnn4duvXylMCGNzVQOcddEPaz62u1w7yMnkzS.png",
+            "url": "https://shibircloud.com/pdf/rahe_amol_01_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "কোরআন ও সুন্নাহ, স্থান – কাল প্রেক্ষিত",
+            "writer": "ড. তাহা জাবির আল-আলওয়ানী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/quran_o_sunnah.jpg",
+            "url": "https://shibircloud.com/pdf/quran_o_sunnah_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সুনান ইবনে মাজা ( Part – 1 )",
+            "writer": "আবু আবদুল্লাহ ইবনে মাজা (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/sunan_ibn_maja_1.jpg",
+            "url": "http://shibircloud.com/pdf/sunan_ibn_maja_1.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সুনান ইবনে মাজা ( Part – 2 )",
+            "writer": "আবু আবদুল্লাহ ইবনে মাজা (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/sunan_ibn_maja_1.jpg",
+            "url": "http://shibircloud.com/pdf/sunan_ibn_maja_2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সুনান ইবনে মাজা ( Part – 3 )",
+            "writer": "আবু আবদুল্লাহ ইবনে মাজা (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/sunan_ibn_maja_1.jpg",
+            "url": "http://shibircloud.com/pdf/sunan_ibn_maja_3.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সুনান ইবনে মাজা ( Part – 4 )",
+            "writer": "আবু আবদুল্লাহ ইবনে মাজা (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/sunan_ibn_maja_1.jpg",
+            "url": "http://shibircloud.com/pdf/sunan_ibn_maja_4.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "শামাইলুন নাবিয়্যী",
+            "writer": "ইমাম আবু ঈসা আত-তিরমিযী (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/shamailun_nabiyi.jpg",
+            "url": "http://shibircloud.com/pdf/shamailun_nabiyi.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সুনান আন-নাসা’ঈ ( Part – 1 )",
+            "writer": "ইমাম আবু আবদুর রহমান আন-নাসা’ঈ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/sunan_an_nasai_1.jpg",
+            "url": "http://shibircloud.com/pdf/sunan_an_nasai_1.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সুনান আন-নাসা’ঈ ( Part – 3 )",
+            "writer": "ইমাম আবু আবদুর রহমান আন-নাসা’ঈ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/sunan_an_nasai_1.jpg",
+            "url": "http://shibircloud.com/pdf/sunan_an_nasai_3.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সুনান আন-নাসা’ঈ ( Part – 2 )",
+            "writer": "ইমাম আবু আবদুর রহমান আন-নাসা’ঈ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/sunan_an_nasai_1.jpg",
+            "url": "http://shibircloud.com/pdf/sunan_an_nasai_2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "মুয়াত্তা ইমাম মালিক ( ১ম খন্ড )",
+            "writer": "মুহাম্মদ রিজাউল করীম",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/muwatta_1.jpg",
+            "url": "http://shibircloud.com/pdf/muwatta_1.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "মুয়াত্তা ইমাম মালিক ( ২য় খন্ড )",
+            "writer": "মুহাম্মদ রিজাউল করীম",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/muwatta_1.jpg",
+            "url": "http://shibircloud.com/pdf/muwatta_2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "মিশকাত শরীফ ( ১ম খন্ড )",
+            "writer": "আল্লামা ওলীউদ্দীন আবু আবদুল্লাহ আল-খতীব-আল-উমরী আত্‌ তাবরিযী রঃ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/mishkat_shorif_1.jpg",
+            "url": "https://shibircloud.com/pdf/mishkat_shorif_1_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "মিশকাত শরীফ (২য় খন্ড )",
+            "writer": "আল্লামা ওলীউদ্দীন আবু আবদুল্লাহ আল-খতীব-আল-উমরী আত্‌ তাবরিযী রঃ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/mishkat_shorif_1.jpg",
+            "url": "https://shibircloud.com/pdf/mishkat_shorif_2_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "মিশকাত শরীফ (৩য় খন্ড )",
+            "writer": "আল্লামা ওলীউদ্দীন আবু আবদুল্লাহ আল-খতীব-আল-উমরী আত্‌ তাবরিযী রঃ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/mishkat_shorif_1.jpg",
+            "url": "http://shibircloud.com/pdf/mishkat_shorif_3.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "মিশকাত শরীফ (৪র্থ খন্ড )",
+            "writer": "আল্লামা ওলীউদ্দীন আবু আবদুল্লাহ আল-খতীব-আল-উমরী আত্‌ তাবরিযী রঃ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/mishkat_shorif_1.jpg",
+            "url": "http://shibircloud.com/pdf/mishkat_shorif_4.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "হাদীস নিয়ে বিভ্রান্তি",
+            "writer": "ড. আ. ছ. ম. তরীকুল ইসলাম",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/hadis_niye_bivranti.jpg",
+            "url": "https://shibircloud.com/pdf/hadis_niye_bivranti_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "নির্বাচিত হাজার হাদীস",
+            "writer": "অধ্যাপক মুজিবুর রহমান",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/nirbacito_hajar_hadis.jpg",
+            "url": "http://shibircloud.com/pdf/nirbacito_hajar_hadis.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "হাদীস পড়ো জীবন গড়ো",
+            "writer": "আবদুস শহীদ নাসিম",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/hadis_poro_jibon_goro.jpg",
+            "url": "http://shibircloud.com/pdf/hadis_poro_jibon_goro.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "এসো জানি নবীর বাণী",
+            "writer": "আবদুস শহীদ নাসিম",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/esho_jani_nobir_bani.jpg",
+            "url": "http://shibircloud.com/pdf/esho_jani_nobir_bani.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "হাদীস শরীফ – ২য় খন্ড",
+            "writer": "মাওলানা মুহাম্মাদ আব্দুর রহীম (রহ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Pages-from-hadis_sharif_02.jpg",
+            "url": "https://shibircloud.com/pdf/hadis_sharif_02_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "হাদীস শরীফ – ৩য় ও ৪র্থ খন্ড",
+            "writer": "মাওলানা মুহাম্মাদ আব্দুর রহীম (রহ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Pages-from-hadis_sharif_03.jpg",
+            "url": "https://shibircloud.com/pdf/hadis_sharif_03_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "আবু দাঊদ শরীফ (ইসলামিক ফাউন্ডেশন) ( ১ম খন্ড )",
+            "writer": "ইমাম আবু দাঊদ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/dawd.png",
+            "url": "http://shibircloud.com/pdf/sunan_abi_dawd_01.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "আবু দাঊদ শরীফ (ইসলামিক ফাউন্ডেশন) (২য় খন্ড )",
+            "writer": "ইমাম আবু দাঊদ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/dawd.png",
+            "url": "http://shibircloud.com/pdf/sunan_abi_dawd_02.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "আবু দাঊদ শরীফ (ইসলামিক ফাউন্ডেশন) (৩য় খন্ড )",
+            "writer": "ইমাম আবু দাঊদ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/dawd.png",
+            "url": "http://shibircloud.com/pdf/sunan_abi_dawd_03.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "আবু দাঊদ শরীফ (ইসলামিক ফাউন্ডেশন) (৪র্থ খন্ড )",
+            "writer": "ইমাম আবু দাঊদ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/dawd.png",
+            "url": "http://shibircloud.com/pdf/sunan_abi_dawd_04.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "আবু দাঊদ শরীফ (বাংলাদেশ ইসলামিক সেন্টার) (১ম খন্ড )",
+            "writer": "ইমাম আবু দাঊদ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/dawd.png",
+            "url": "http://shibircloud.com/pdf/sunan_abu_dawud_1.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "আবু দাঊদ শরীফ (বাংলাদেশ ইসলামিক সেন্টার) (২য় খন্ড )",
+            "writer": "ইমাম আবু দাঊদ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/dawd.png",
+            "url": "http://shibircloud.com/pdf/sunan_abu_dawud_2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "আবু দাঊদ শরীফ (বাংলাদেশ ইসলামিক সেন্টার) (৩য় খন্ড)",
+            "writer": "ইমাম আবু দাঊদ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/dawd.png",
+            "url": "http://shibircloud.com/pdf/sunan_abu_dawud_3.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "আবু দাঊদ শরীফ (বাংলাদেশ ইসলামিক সেন্টার) (৪র্থ খন্ড)",
+            "writer": "ইমাম আবু দাঊদ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/dawd.png",
+            "url": "http://shibircloud.com/pdf/sunan_abu_dawud_4.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "আবু দাঊদ শরীফ (বাংলাদেশ ইসলামিক সেন্টার) (৫ম খন্ড)",
+            "writer": "ইমাম আবু দাঊদ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/dawd.png",
+            "url": "http://shibircloud.com/pdf/sunan_abu_dawud_5.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "আবু দাঊদ শরীফ (বাংলাদেশ ইসলামিক সেন্টার) (৬ষ্ঠ খন্ড)",
+            "writer": "ইমাম আবু দাঊদ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/dawd.png",
+            "url": "http://shibircloud.com/pdf/sunan_abu_dawud_6.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "আত তারগীব ওয়াত তারহীব",
+            "writer": "হাফেজ ইমাম আবু মুহাম্মদ যাকিউদ্দিন আব্দুল আযীম বিন আব্দুল কাওয়ী আল-মুনযেরী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Slide18.jpg",
+            "url": "http://shibircloud.com/pdf/at_targib_oyat_tarhib_3.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "বুখারী শরীফ ( Part – 01 ) (ইসলামিক ফাউন্ডেশন)",
+            "writer": "ইমাম মুহাম্মদ ইবন ইসমাঈল বুখারী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/bukhari.png",
+            "url": "http://shibircloud.com/pdf/bukhari_01.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "বুখারী শরীফ ( Part – 02 ) (ইসলামিক ফাউন্ডেশন)",
+            "writer": "ইমাম মুহাম্মদ ইবন ইসমাঈল বুখারী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/bukhari.png",
+            "url": "http://shibircloud.com/pdf/bukhari_02.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "বুখারী শরীফ ( Part – 03 ) (ইসলামিক ফাউন্ডেশন)",
+            "writer": "ইমাম মুহাম্মদ ইবন ইসমাঈল বুখারী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/bukhari.png",
+            "url": "http://shibircloud.com/pdf/bukhari_03.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "বুখারী শরীফ ( Part – 04 ) (ইসলামিক ফাউন্ডেশন)",
+            "writer": "ইমাম মুহাম্মদ ইবন ইসমাঈল বুখারী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/bukhari.png",
+            "url": "http://shibircloud.com/pdf/bukhari_04.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "বুখারী শরীফ ( Part – 05 ) (ইসলামিক ফাউন্ডেশন)",
+            "writer": "ইমাম মুহাম্মদ ইবন ইসমাঈল বুখারী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/bukhari.png",
+            "url": "http://shibircloud.com/pdf/bukhari_05.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "বুখারী শরীফ ( Part – 06 ) (ইসলামিক ফাউন্ডেশন)",
+            "writer": "ইমাম মুহাম্মদ ইবন ইসমাঈল বুখারী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/bukhari.png",
+            "url": "http://shibircloud.com/pdf/bukhari_06.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "বুখারী শরীফ ( Part – 07 ) (ইসলামিক ফাউন্ডেশন)",
+            "writer": "ইমাম মুহাম্মদ ইবন ইসমাঈল বুখারী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/bukhari.png",
+            "url": "http://shibircloud.com/pdf/bukhari_07.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "বুখারী শরীফ ( Part – 08 ) (ইসলামিক ফাউন্ডেশন)",
+            "writer": "ইমাম মুহাম্মদ ইবন ইসমাঈল বুখারী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/bukhari.png",
+            "url": "http://shibircloud.com/pdf/bukhari_08.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "বুখারী শরীফ ( Part – 09 ) (ইসলামিক ফাউন্ডেশন)",
+            "writer": "ইমাম মুহাম্মদ ইবন ইসমাঈল বুখারী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/bukhari.png",
+            "url": "http://shibircloud.com/pdf/bukhari_09.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "বুখারী শরীফ ( Part – 10 ) (ইসলামিক ফাউন্ডেশন)",
+            "writer": "ইমাম মুহাম্মদ ইবন ইসমাঈল বুখারী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/bukhari.png",
+            "url": "http://shibircloud.com/pdf/bukhari_10.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "বুখারী শরীফ ( Part – 01 ) ( আধুনিক প্রকাশনী )",
+            "writer": "ইমাম মুহাম্মদ ইবন ইসমাঈল বুখারী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/bukhari.png",
+            "url": "http://shibircloud.com/pdf/sahih_al_bukhari_01.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "বুখারী শরীফ ( Part – 02 ) ( আধুনিক প্রকাশনী )",
+            "writer": "ইমাম মুহাম্মদ ইবন ইসমাঈল বুখারী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/bukhari.png",
+            "url": "http://shibircloud.com/pdf/sahih_al_bukhari_02.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "বুখারী শরীফ ( Part – 03 ) ( আধুনিক প্রকাশনী )",
+            "writer": "ইমাম মুহাম্মদ ইবন ইসমাঈল বুখারী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/bukhari.png",
+            "url": "http://shibircloud.com/pdf/sahih_al_bukhari_03.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "বুখারী শরীফ ( Part – 04 ) ( আধুনিক প্রকাশনী )",
+            "writer": "ইমাম মুহাম্মদ ইবন ইসমাঈল বুখারী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/bukhari.png",
+            "url": "http://shibircloud.com/pdf/sahih_al_bukhari_04.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "বুখারী শরীফ ( Part – 05 ) ( আধুনিক প্রকাশনী )",
+            "writer": "ইমাম মুহাম্মদ ইবন ইসমাঈল বুখারী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/bukhari.png",
+            "url": "http://shibircloud.com/pdf/sahih_al_bukhari_05.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "বুখারী শরীফ ( Part – 06 ) ( আধুনিক প্রকাশনী )",
+            "writer": "ইমাম মুহাম্মদ ইবন ইসমাঈল বুখারী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/bukhari.png",
+            "url": "http://shibircloud.com/pdf/sahih_al_bukhari_06.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "হাদীসের কিসসা",
+            "writer": "আকরাম ফারুক",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Slide1-11.jpg",
+            "url": "http://shibircloud.com/pdf/hadiser_kissa.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "হাদিসের নামে জালিয়াতী",
+            "writer": "ড. আব্দুল্লাহ জাহাঙ্গীর",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Picture6.png",
+            "url": "https://shibircloud.com/pdf/hadiser_name_jaliyati_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "হাদীস সংকলনের ইতিহাস",
+            "writer": "মওলানা মুহাম্মদ আবদুর রহীম (রহ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Picture5.png",
+            "url": "https://shibircloud.com/pdf/hadis_songkoloner_itihas_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "হাদীসের আলোকে মানব জীবন ( ১ম খন্ড )",
+            "writer": "মাওলানা এ.কে.এম ইউসুফ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Picture8.png",
+            "url": "https://shibircloud.com/pdf/hadiser_aloke_manob_jibon_1_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "হাদীসের আলোকে মানব জীবন ( ২য় খন্ড )",
+            "writer": "মাওলানা এ.কে.এম ইউসুফ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/195_Picture8.png",
+            "url": "https://shibircloud.com/pdf/hadiser_aloke_manob_jibon_2_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "হাদীসের আলোকে মানব জীবন ( ৩য় ও ৪র্খ খন্ড )",
+            "writer": "মাওলানা এ.কে.এম ইউসুফ",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Picture8.png",
+            "url": "https://shibircloud.com/pdf/hadiser_aloke_manob_jibon_3-4_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "হাদীসের পরিচয়",
+            "writer": "জিলহজ্জ আলী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/660F6sY2bNzBhmafPCTa47GwLWVLeZzgdE1Ifimy.png",
+            "url": "https://shibircloud.com/pdf/hadiser_poricoy_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "হাদীস শরীফ ( ১ম খন্ড )",
+            "writer": "মাওলানা মুহাম্মাদ আব্দুর রহীম (রহ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/198_Picture6.png",
+            "url": "http://shibircloud.com/pdf/hadis_sharif_01.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "রিয়াদুস সালেহীন ( ১ম খন্ড )",
+            "writer": "ইমাম মুহিউদ্দীন ইয়াহইয়া আন-নববী (রহ.)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/201_Picture5.png",
+            "url": "http://shibircloud.com/pdf/riyadus_salehin_1.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "রিয়াদুস সালেহীন ( ২য় খন্ড )",
+            "writer": "ইমাম মুহিউদ্দীন ইয়াহইয়া আন-নববী (রহ.)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/kLaIrzXkDjw29egBYcQuxKJSOGcoLTVDmM7YeuNP.png",
+            "url": "https://shibircloud.com/pdf/riyadus_salehin_2_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "রিয়াদুস সালেহীন ( ৩য় খন্ড )",
+            "writer": "ইমাম মুহিউদ্দীন ইয়াহইয়া আন-নববী (রহ.)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/jv7BHZGVWijWP5Ik9dW2GyKZ4Vy9tcJmY2HzEiX6.png",
+            "url": "https://shibircloud.com/pdf/riyadus_salehin_3_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "রিয়াদুস সালেহীন ( ৪র্থ খন্ড )",
+            "writer": "ইমাম মুহিউদ্দীন ইয়াহইয়া আন-নববী (রহ.)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/EsYN1RYikh1YQCV38s8FO2zPep17MRsHQ2uoVmL9.png",
+            "url": "https://shibircloud.com/pdf/riyadus_salehin_4_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "এন্তেখাবে হাদীস ( আহসান পাবলিকেশন )",
+            "writer": "আব্দুল গাফফার হাসান নদভী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/Presentation1.jpg",
+            "url": "http://shibircloud.com/pdf/entekhabe_hadis_ahsan.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "যাদে রাহ ( আসাদ বিন হাফিজ সম্পাদিত )",
+            "writer": "মূলঃ আল্লাম জলীল আহসান নদভী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/209_Slide1.jpg",
+            "url": "http://shibircloud.com/pdf/zade_rah_prity.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "যাদে রাহ ( আবদুস শহীদ নাসিম সম্পাদিত )",
+            "writer": "মূলঃ আল্লাম জলীল আহসান নদভী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/6EfsPbdKtuPXiRm4f9fICNxPjjw7kGYzH5Ou9lEL.png",
+            "url": "http://shibircloud.com/pdf/zade_rah_shotabdi.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "সিহাহ সিত্তার হাদীসে কুদসী",
+            "writer": "আবদুস শহীদ নাসিম",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/01.jpg",
+            "url": "http://shibircloud.com/pdf/sihah_sittar_hadise_kudsi.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "মুসলিম শরীফ ( part- 1 )",
+            "writer": "ইমাম আবুল হুসাইন মুসলিম ইবনুল হাজ্জাজ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/212_Picture1.png",
+            "url": "http://shibircloud.com/pdf/muslim_01.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "মুসলিম শরীফ ( part -2 )",
+            "writer": "ইমাম আবুল হুসাইন মুসলিম ইবনুল হাজ্জাজ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/213_Picture1.png",
+            "url": "http://shibircloud.com/pdf/muslim_02.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "মুসলিম শরীফ ( Part – 03 )",
+            "writer": "ইমাম আবুল হুসাইন মুসলিম ইবনুল হাজ্জাজ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/214_Picture1.png",
+            "url": "http://shibircloud.com/pdf/muslim_03.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "মুসলিম শরীফ ( Part – 04 )",
+            "writer": "ইমাম আবুল হুসাইন মুসলিম ইবনুল হাজ্জাজ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/215_Picture1.png",
+            "url": "http://shibircloud.com/pdf/muslim_04.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "মুসলিম শরীফ ( Part – 05 )",
+            "writer": "ইমাম আবুল হুসাইন মুসলিম ইবনুল হাজ্জাজ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/216_Picture1.png",
+            "url": "http://shibircloud.com/pdf/muslim_05.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "মুসলিম শরীফ ( Part – 06 )",
+            "writer": "ইমাম আবুল হুসাইন মুসলিম ইবনুল হাজ্জাজ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/217_Picture1.png",
+            "url": "http://shibircloud.com/pdf/muslim_06.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "মুসলিম শরীফ ( Part – 07 )",
+            "writer": "ইমাম আবুল হুসাইন মুসলিম ইবনুল হাজ্জাজ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/218_Picture1.png",
+            "url": "http://shibircloud.com/pdf/muslim_07.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "মুসলিম শরীফ ( Part – 08 )",
+            "writer": "ইমাম আবুল হুসাইন মুসলিম ইবনুল হাজ্জাজ (র)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/219_Picture1.png",
+            "url": "http://shibircloud.com/pdf/muslim_08.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "হাদীছের তত্ত্ব ও ইতিহাস",
+            "writer": "মাওলানা নূর মোহাম্মদ আ’জমী (রঃ)",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/TqhLSGhSa5gpstotLxkMYblwC2mW3VVpbo21SC8K.png",
+            "url": "https://shibircloud.com/pdf/hadiser_totto_o_itihas_v2.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "রাহে আমল – ২য় খণ্ড",
+            "writer": "আল্লামা জলিল আহসান নদভি",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/3quSucpGJnH26lEvwp9dsFasUr5Ih46O4ZTCOluf.png",
+            "url": "http://shibircloud.com/pdf/rahe_amol_02.pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "Bukhari 1st Part (Kitabul ilm)",
+            "writer": "ইমাম বুখারী",
+            "cover": "https://json4-324-4255ffe-3432626-12-44132543536-241254643ge-25326.pages.dev/isc-cover/kPztp7uwECQXskbN59aute2IldDgKvsmwPkYr2fL.png",
+            "url": "https://www.icsbook.info/uploads/hadis/Bukhari%201st%20Part%20(Kitabul%20ilm).pdf",
+            "category": "হাদিস",
+            "category_icon": "https://ref-icons.pages.dev/4.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        },
+        {
+            "name": "রুকইয়াহ",
+            "writer": "আব্দুল্লাহ আল মামুন",
+            "cover": "https://cdn.jsdelivr.net/gh/ankitasinhacse-ui/ref@main/Rukyaha-Abdullah_Al_Mahmud-a2baa-296011.png",
+            "url": "https://drive.google.com/file/d/1ZIFP5jBASzAXSZ9Z3Jkzj2Yz9nHQYd5f/view?usp=sharing",
+            "category": "রুকাইয়া",
+            "category_icon": "https://ref-icons.pages.dev/1.png",
+            "writer_img": "https://ref-icons.pages.dev/2.png"
+        }
+    ]
+}

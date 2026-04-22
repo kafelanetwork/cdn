@@ -1,80 +1,93 @@
-# 🌟 Kafela Icons CDN
+# 🌟 Kafela Global CDN
 
 [![GitHub repository](https://img.shields.io/badge/GitHub-Repository-blue.svg)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-Welcome to the **Kafela Icons CDN** repository! This repository serves as a centralized, high-performance Content Delivery Network (CDN) for hosting premium, category-specific icons used across the Kafela ecosystem. 
+Welcome to the **Kafela Global CDN** repository! This repository serves as a centralized, high-performance Content Delivery Network (CDN) for hosting all static assets across the Kafela ecosystem.
 
-These icons are carefully designed to represent various Islamic topics, categories, and sections, ensuring a consistent, vibrant, and beautiful visual experience across all Kafela platforms and web applications.
+This CDN is designed to distribute a wide variety of assets quickly and reliably, including:
+- 🎨 **CSS & Stylesheets** for global UI components.
+- ⚡ **JavaScript (JS)** files for shared functionality.
+- 🖼️ **Icons & Images** for Islamic topics, categories, and web assets.
+- 📄 **JSON Data & API Payloads** for application state and content.
+- 📦 **Other static assets** needed across our platforms.
 
 ---
 
 ## 🚀 How to Use (CDN Integration)
 
-You can easily integrate these icons into any web project, React application, Astro site, or mobile app by using direct CDN links. We recommend using **jsDelivr** for fast, edge-cached, and reliable delivery.
+You can integrate these assets into any web project, Astro site, React application, or mobile app by using direct CDN links. We strongly recommend using **jsDelivr** for edge-cached, fast, and globally distributed delivery.
 
 ### 🔗 jsDelivr (Recommended for Production)
 
-Use the following URL format to fetch an icon via the jsDelivr global CDN:
+Use the following URL format to fetch any file via the jsDelivr global CDN:
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/USERNAME/CDN@main/icons/FILENAME.png" alt="Icon Name">
+<!-- For CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/USERNAME/CDN@main/css/FILENAME.css">
+
+<!-- For JavaScript -->
+<script src="https://cdn.jsdelivr.net/gh/USERNAME/CDN@main/js/FILENAME.js"></script>
+
+<!-- For Icons/Images -->
+<img src="https://cdn.jsdelivr.net/gh/USERNAME/CDN@main/icons/FILENAME.png" alt="Icon">
+
+<!-- For JSON/Data -->
+<script>
+  fetch('https://cdn.jsdelivr.net/gh/USERNAME/CDN@main/json/FILENAME.json')
+    .then(response => response.json())
+    .then(data => console.log(data));
+</script>
 ```
 > [!NOTE]
-> Replace `USERNAME` with your actual GitHub username (e.g., `rokibul` or your organization name) and `FILENAME` with the desired icon name.
-
-**Example (Quran Icon):**
-```html
-<img src="https://cdn.jsdelivr.net/gh/USERNAME/CDN@main/icons/quran.png" alt="Quran">
-```
-
-### 🔗 GitHub Raw Link (Alternative)
-
-```html
-<img src="https://raw.githubusercontent.com/USERNAME/CDN/main/icons/quran.png" alt="Quran">
-```
+> Replace `USERNAME` with your actual GitHub username (e.g., `rokibul` or your organization name) and adjust the folder path based on what asset you are pulling.
 
 ---
 
-## 🗂️ Icon Directory
+## 🗂️ Project Structure
 
-The `icons/` directory currently includes a comprehensive set of high-quality `.png` assets tailored for Islamic content. Here is a quick reference for some of the key icons available:
+To maintain organization as the CDN scales, please adhere to the following folder structure:
 
-| Icon Preview | Filename | Category / Topic |
-| :---: | :--- | :--- |
-| 📖 | `quran.png` | Quranic Resources & Recitations |
-| 📜 | `hadis.png` | Hadith Collections |
-| 🤲 | `dua_zikir.png` | Supplications and Remembrance |
-| 🕌 | `hajj_umrah.png` | Hajj, Umrah & Pilgrimage Guides |
-| 🌙 | `ramadan.png` | Fasting, Ramadan & Tarawih |
-| ⚖️ | `halal_haram.png` | Islamic Jurisprudence (Fiqh) |
-| 🛡️ | `iman_akida.png` | Faith and Core Beliefs |
-| 🚶 | `sirat.png` | Biography of the Prophet (PBUH) |
-| 👤 | `islami_bekttitto.png` | Islamic Personalities |
-| 🧬 | `islam_biggan.png` | Islam and Science |
+```text
+CDN/
+├── css/        # Global stylesheets and CSS variables
+├── js/         # Shared scripts, utilities, and components
+├── icons/      # PNG, SVG, and other icon assets
+├── images/     # General images, banners, and backgrounds
+├── json/       # Static JSON files, data dumps, and API payloads
+└── README.md   # Project documentation
+```
 
-> [!TIP]
-> *This is just a subset! Explore the complete list of 30+ icons directly in the [`/icons`](./icons) directory.*
+### 🖼️ Featured: The Icon Directory (`/icons`)
+The `/icons` directory currently includes a comprehensive set of premium `.png` assets tailored for Islamic content, such as:
+- `quran.png` (Quranic Resources)
+- `hadis.png` (Hadith Collections)
+- `dua_zikir.png` (Supplications)
+- `ramadan.png` (Fasting & Tarawih)
+- *And many more...*
 
 ---
 
 ## 🛠️ Contribution Guidelines
 
-We welcome additions to the Kafela Icons library! To ensure consistency, please follow these guidelines when adding new icons:
+We welcome additions to the Kafela Global CDN! To ensure stability and visual consistency, please follow these guidelines when adding new assets:
 
-1. **Format Requirements:** All icons must be in `.png` format to support transparent backgrounds.
-2. **Visual Consistency:** Ensure icons are high-resolution, visually clean, and align with Kafela's premium design aesthetics.
-3. **Naming Convention:** Use `snake_case` for all file names (e.g., `new_category_icon.png`). Avoid spaces or special characters.
+1. **Format & Optimization:** 
+   - Minify JS and CSS files before uploading to ensure fast delivery.
+   - Compress images and icons to reduce file size without losing quality.
+   - Ensure `.json` files are properly formatted.
+2. **Organization:** Place your files in the correct respective folders (`/css`, `/js`, `/icons`, `/json`, etc.). Create the folders if they don't exist yet.
+3. **Naming Convention:** Use `kebab-case` or `snake_case` for file names (e.g., `global-styles.css`, `quran_icon.png`). Avoid spaces or special characters.
 4. **Submission:**
    - Fork this repository.
-   - Add your new `.png` files to the `icons/` folder.
-   - Submit a Pull Request (PR) with a brief description of the new icons.
+   - Add your new files to the appropriate directory.
+   - Submit a Pull Request (PR) describing what you added.
 
 ---
 
 ## 📄 License
 
-This repository and its assets are provided under the **MIT License**. You are free to use, modify, and distribute these icons in your own Islamic projects!
+This repository and its assets are provided under the **MIT License**. You are free to use, modify, and distribute these assets in your own Islamic projects!
 
 ---
 <div align="center">
